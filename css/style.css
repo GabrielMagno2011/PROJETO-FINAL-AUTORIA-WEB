@@ -2,17 +2,28 @@ body{
     background-color: #0F0C1B;
     color: #F8F9FA;
     font-family:Firjar,system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 0;
 }
-.header{
-    background-color:#8B5CF6;
-    border-bottom: 1px solid #5c5c5c;
-    font-size: x-large;
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 24px;                       /* espaço fixo entre os itens */
+  padding: 10px 24px;
+  background-color:#8B5CF6;  
+}
+.header > a {
+  display: flex;
+  align-items: center;
+  color: #F8F9FA;
+  text-decoration: none;
+}
+.header > a:nth-child(2) {
+  margin-right: auto;
+}
 
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-
-    padding: 10px 5px;
+.header > a:hover {
+  text-decoration: underline;
 }
 #logo{
     width: 64px;
@@ -147,12 +158,80 @@ p.corpo-sinopse,p.corpo-forum{
 
 .bloco-analise p {
     margin: 0;
+    font-family:Playfair Display,Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
 }
-  /* Telas de até 768px (tablets e celulares) */
-  @media (max-width: 768px) {
-    .selecao {
-      flex-direction: column;
-      align-items: center;
-      text-align: center; /* Faz os itens ocuparem a largura total (ou use 'center' para centralizar) */
-    }
+/* ===== CELULARES (até 768px) ===== */
+@media (max-width: 768px) {
+
+  /* Seleção: itens empilhados */
+  .selecao {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
   }
+
+  /* Interesses: rolagem horizontal */
+  .interesses {
+    padding: 0 12px;
+  }
+
+  .lista-interesses {
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding: 8px 0 16px;
+    scrollbar-width: none;
+  }
+
+  .lista-interesses::-webkit-scrollbar {
+    display: none;
+  }
+
+  .item-interesse {
+    flex: 0 0 70%;
+    scroll-snap-align: start;
+  }
+
+  .item-interesse img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 7 / 5;
+  }
+
+  /* Cabeçalho em grade: logo + nome na 1ª linha, categorias na 2ª */
+  .header {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    align-items: center;
+    gap: 4px 0;
+    font-size: 1rem;
+    padding: 8px 12px;
+  }
+
+  .header > a:nth-child(1) {
+    grid-column: span 2;
+    justify-content: center;
+  }
+
+  #logo {
+    width: 48px;
+    height: 48px;
+  }
+
+  .header > a:nth-child(2) {
+    grid-column: span 4;
+    margin-right: 0;
+    font-size: 1.25rem;
+    font-weight: bold;
+    padding-left: 8px;
+  }
+
+  .header > a:nth-child(n+3) {
+    grid-column: span 2;
+    justify-content: center;
+    text-align: center;
+    padding: 6px 0;
+  }
+}
