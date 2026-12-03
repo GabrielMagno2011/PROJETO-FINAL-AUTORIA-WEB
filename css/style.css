@@ -60,10 +60,10 @@ img {
     gap: 12px;
     
 }
-p.corpo-sinopse{
+p.corpo-sinopse,p.corpo-forum{
   font-family:Playfair Display,Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
 }
-.abertura-sinopse {
+.abertura-sinopse,.abertura-forum {
     display: flex;
     align-items: flex-end;      /* joga o título e botões para a parte de baixo (ou use center para deixar no meio) */
     gap: 16px;
@@ -74,11 +74,11 @@ p.corpo-sinopse{
     background-size: cover;
     background-position: center;
 }
-.abertura-sinopse h1 {
+.abertura-sinopse h1,.abertura-forum h1 {
     margin: 0;                  /* tira a margem padrão do h1 para não desalinhar */
 }
 
-.abertura-sinopse a {
+.abertura-sinopse a, .abertura-forum a {
     text-decoration: none;
     padding: 8px 14px;
     border-radius: 6px;
@@ -87,7 +87,7 @@ p.corpo-sinopse{
     white-space: nowrap;        /* impede o texto de quebrar linha */
 }
 
-.abertura-sinopse button {
+.abertura-sinopse button, .abertura-forum button {
     width: 40px;                /* tamanho proporcional à linha */
     height: 40px;
     padding: 6px;
@@ -101,7 +101,7 @@ p.corpo-sinopse{
     flex-shrink: 0;             /* impede o botão de amassar se o título for grande */
 }
 
-.abertura-sinopse button img {
+.abertura-sinopse button img, .abertura-forum button img {
     width: 100%;
     height: 100%;
     object-fit: contain;        /* ajusta a imagem sem distorcer */
