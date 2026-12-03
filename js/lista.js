@@ -2,7 +2,7 @@ const categorias = {
     filmes: {
         titulo: "Filmes",
         itens: [
-            { imagem: "../img/filmes/filme1.webp", alt: "Backrooms", link: "sinopse.html?id=  backrooms" },
+            { imagem: "../img/filmes/filme1.webp", alt: "Backrooms", link: "sinopse.html?id=backrooms"},
             { imagem: "../img/filmes/filme2.webp", alt: "O Show de Truman", link: "sinopse.html?id=show-truman" },
             { imagem: "../img/filmes/filme3.webp", alt: "Sonic 3: O Filme", link: "sinopse.html?id=sonic-3" },
             { imagem: "../img/filmes/filme4.webp", alt: "Harry Potter e o Cálice de Fogo", link: "sinopse.html?id=harry-potter-4" }
