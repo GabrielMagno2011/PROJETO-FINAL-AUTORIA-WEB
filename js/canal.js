@@ -1,19 +1,19 @@
 const catalogo = [
   // Filmes
-  { nome: "Filme 1", tipo: "Filme", imagem: "../img/filmes/filme1.webp", link: "#" },
-   { nome: "Filme 2", tipo: "Filme", imagem: "../img/filmes/filme2.webp", link: "#" },
+  { nome: "Backrooms", tipo: "Filme", imagem: "../img/filmes/filme1.webp", link: "sinopse.html?id=filme-1" },
+  { nome: "O Show de Truman", tipo: "Filme", imagem: "../img/filmes/filme2.webp", link: "sinopse.html?id=filme-2" },
   { nome: "Sonic 3: O Filme", tipo: "Filme", imagem: "../img/filmes/filme3.webp", link: "sinopse.html?id=sonic-3" },
   { nome: "Harry Potter e o Cálice de Fogo", tipo: "Filme", imagem: "../img/filmes/filme4.webp", link: "sinopse.html?id=harry-potter-4" },
 
   // Séries
-   { nome: "Série 1", tipo: "Série", imagem: "../img/series/serie1.webp", link: "#" },
-   { nome: "Série 2", tipo: "Série", imagem: "../img/series/serie2.webp", link: "#" },
+  { nome: "JoJo's Bizarre Adventure: Golden Wind", tipo: "Série", imagem: "../img/series/serie1.webp", link: "sinopse.html?id=serie-1" },
+  { nome: "The Disastrous Life of Saiki K.", tipo: "Série", imagem: "../img/series/serie2.webp", link: "sinopse.html?id=serie-2" },
   { nome: "Pokémon Horizons: Altas Esperanças", tipo: "Série", imagem: "../img/series/serie3.webp", link: "sinopse.html?id=pokemon-horizontes" },
   { nome: "Peixonauta", tipo: "Série", imagem: "../img/series/serie4.webp", link: "sinopse.html?id=peixonauta" },
 
   // Jogos
-   { nome: "Jogo 1", tipo: "Jogo", imagem: "../img/jogos/jogo1.webp", link: "#" },
-   { nome: "Jogo 2", tipo: "Jogo", imagem: "../img/jogos/jogo2.webp", link: "#" },
+  { nome: "Half-Life 2", tipo: "Jogo", imagem: "../img/jogos/jogo1.webp", link: "sinopse.html?id=jogo-1" },
+  { nome: "Rain World", tipo: "Jogo", imagem: "../img/jogos/jogo2.webp", link: "sinopse.html?id=jogo-2" },
   { nome: "Pokémon Legends: Arceus", tipo: "Jogo", imagem: "../img/jogos/jogo3.webp", link: "sinopse.html?id=pokemon-arceus" },
   { nome: "Deltarune", tipo: "Jogo", imagem: "../img/jogos/jogo4.webp", link: "sinopse.html?id=deltarune" }
 ];
