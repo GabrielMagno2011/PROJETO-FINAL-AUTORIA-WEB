@@ -125,6 +125,29 @@ p.corpo-sinopse,p.corpo-forum{
   border-radius: 6px;
   display: block;
 }
+.bloco-analise {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 40px;
+}
+
+.bloco-analise .avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.bloco-analise .usuario {
+    margin: 0 0 12px;
+    font-weight: normal;
+}
+
+.bloco-analise p {
+    margin: 0;
+}
   /* Telas de até 768px (tablets e celulares) */
   @media (max-width: 768px) {
     .selecao {
