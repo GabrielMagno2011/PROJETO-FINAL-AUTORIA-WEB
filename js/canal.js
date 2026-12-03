@@ -1,6 +1,6 @@
 const catalogo = [
   // Filmes
-  { nome: "Backrooms", tipo: "Filme", imagem: "../img/filmes/filme1.webp", link: "sinopse.html?id=  backrooms" },
+  { nome: "Backrooms", tipo: "Filme", imagem: "../img/filmes/filme1.webp", link: "sinopse.html?id=backrooms" },
    { nome: "O Show de Truman", tipo: "Filme", imagem: "../img/filmes/filme2.webp", link: "sinopse.html?id=show-truman" },
   { nome: "Sonic 3: O Filme", tipo: "Filme", imagem: "../img/filmes/filme3.webp", link: "sinopse.html?id=sonic-3" },
   { nome: "Harry Potter e o Cálice de Fogo", tipo: "Filme", imagem: "../img/filmes/filme4.webp", link: "sinopse.html?id=harry-potter-4" },
@@ -8,7 +8,7 @@ const catalogo = [
   // Séries
    { nome: "JoJo's Bizarre Adventure: Golden Wind", tipo: "Série", imagem: "../img/series/serie1.webp", link: "sinopse.html?id=jojo" },
    { nome: "The Disastrous Life of Saiki K.", tipo: "Série", imagem: "../img/series/serie2.webp", link: "sinopse.html?id=saikik" },
-  { nome: "Pokémon Horizons: Altas Esperanças", tipo: "Série", imagem: "../img/series/serie3.webp", link: "sinopse.html?id=pokemon-horizontes" },
+  { nome: "Pokémon Horizontes: Altas Esperanças", tipo: "Série", imagem: "../img/series/serie3.webp", link: "sinopse.html?id=pokemon-horizontes" },
   { nome: "Peixonauta", tipo: "Série", imagem: "../img/series/serie4.webp", link: "sinopse.html?id=peixonauta" },
 
   // Jogos

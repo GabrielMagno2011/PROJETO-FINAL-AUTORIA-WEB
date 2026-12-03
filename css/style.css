@@ -39,7 +39,8 @@ img {
   .selecao {
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 12px;
     padding: 10px 0;
   }
@@ -71,8 +72,9 @@ img {
     gap: 12px;
     
 }
-p.corpo-sinopse,p.corpo-forum{
-  font-family:Playfair Display,Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+.corpo-sinopse, .corpo-forum {
+  font-family: "Playfair Display", Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  padding: 0 16px;   /* o texto estava colado nas bordas no celular */
 }
 .abertura-sinopse,.abertura-forum {
     display: flex;
@@ -234,4 +236,7 @@ p.corpo-sinopse,p.corpo-forum{
     text-align: center;
     padding: 6px 0;
   }
+  .bloco-analise .avatar {
+     width: 72px; height: 72px; 
+    }
 }

@@ -3,7 +3,7 @@ const midias = {
     "backrooms": {
         nome: "Backrooms",
         fundo: "../img/filmes/filme1.webp",
-        forum: "forum.html?id=  backrooms",
+        forum: "forum.html?id=backrooms",
         sinopse: "Quando uma anomalia dimensional abre passagem para um labirinto infinito de salas vazias, paredes amareladas e luzes fluorescentes zumbindo sem parar, aqueles que caem fora da realidade precisam encontrar uma saída enquanto descobrem que não estão sozinhos naqueles corredores."
     },
     "show-truman": {

@@ -32,7 +32,7 @@ function carregarInteresses() {
 
     const img = document.createElement("img");
     img.src = escolhido.imagem;
-
+    img.alt = escolhido.nome;
     link.appendChild(img);
     container.appendChild(link);
   }
