@@ -1,12 +1,12 @@
 const catalogo = [
   // Filmes
-  { nome: "Backrooms", imagem: "../img/filmes/filme1.webp", link: "../pages/sinopse.html?id=  backrooms" },
-  { nome: "O Show de Truman", imagem: "../img/filmes/filme2.webp", link: "../sinopse.html?id=show-truman" },
-  { nome: "Sonic 3: O Filme", imagem: "../img/filmes/filme3.webp", link: "../sinopse.html?id=sonic-3" },
-  { nome: "Harry Potter e o Cálice de Fogo"  , imagem: "../img/filmes/filme4.webp", link: "../sinopse.html?id=harry-potter-4" },
+  { nome: "Backrooms", imagem: "../img/filmes/filme1.webp", link: "../pages/sinopse.html?id=backrooms" },
+  { nome: "O Show de Truman", imagem: "../img/filmes/filme2.webp", link: "pages/sinopse.html?id=show-truman" },
+  { nome: "Sonic 3: O Filme", imagem: "../img/filmes/filme3.webp", link: "../pages/sinopse.html?id=sonic-3" },
+  { nome: "Harry Potter e o Cálice de Fogo"  , imagem: "../img/filmes/filme4.webp", link: "../pages/sinopse.html?id=harry-potter-4" },
 
   // Séries
-  { nome: "JoJo's Bizarre Adventure: Golden Wind", imagem: "../img/series/serie1.webp", link: "../pages/sinopse.html?id=jojo" },
+  { nome: "JoJo's Bizarre Adventure: Golden Wind", imagem: "../img/series/serie1.webp", link: "../pages/pages/sinopse.html?id=jojo" },
   { nome: "The Disastrous Life of Saiki K.", imagem: "../img/series/serie2.webp", link: "../pages/sinopse.html?id=saikik" },
   { nome: "Pokémon Horizons: Altas Esperanças", imagem: "../img/series/serie3.webp", link: "../pages/sinopse.html?id=pokemon-horizontes" },
   { nome: "Peixonauta", imagem: "../img/series/serie4.webp", link: "../pages/sinopse.html?id=peixonauta" },
