@@ -1,19 +1,19 @@
 const catalogo = [
   // Filmes
-  { nome: "Backrooms", tipo: "Filme", imagem: "../img/filmes/filme1.webp", link: "sinopse.html?id=filme-1" },
-  { nome: "O Show de Truman", tipo: "Filme", imagem: "../img/filmes/filme2.webp", link: "sinopse.html?id=filme-2" },
+  { nome: "Backrooms", tipo: "Filme", imagem: "../img/filmes/filme1.webp", link: "sinopse.html?id=  backrooms" },
+   { nome: "O Show de Truman", tipo: "Filme", imagem: "../img/filmes/filme2.webp", link: "sinopse.html?id=show-truman" },
   { nome: "Sonic 3: O Filme", tipo: "Filme", imagem: "../img/filmes/filme3.webp", link: "sinopse.html?id=sonic-3" },
   { nome: "Harry Potter e o Cálice de Fogo", tipo: "Filme", imagem: "../img/filmes/filme4.webp", link: "sinopse.html?id=harry-potter-4" },
 
   // Séries
-  { nome: "JoJo's Bizarre Adventure: Golden Wind", tipo: "Série", imagem: "../img/series/serie1.webp", link: "sinopse.html?id=serie-1" },
-  { nome: "The Disastrous Life of Saiki K.", tipo: "Série", imagem: "../img/series/serie2.webp", link: "sinopse.html?id=serie-2" },
+   { nome: "JoJo's Bizarre Adventure: Golden Wind", tipo: "Série", imagem: "../img/series/serie1.webp", link: "sinopse.html?id=jojo" },
+   { nome: "The Disastrous Life of Saiki K.", tipo: "Série", imagem: "../img/series/serie2.webp", link: "sinopse.html?id=saikik" },
   { nome: "Pokémon Horizons: Altas Esperanças", tipo: "Série", imagem: "../img/series/serie3.webp", link: "sinopse.html?id=pokemon-horizontes" },
   { nome: "Peixonauta", tipo: "Série", imagem: "../img/series/serie4.webp", link: "sinopse.html?id=peixonauta" },
 
   // Jogos
-  { nome: "Half-Life 2", tipo: "Jogo", imagem: "../img/jogos/jogo1.webp", link: "sinopse.html?id=jogo-1" },
-  { nome: "Rain World", tipo: "Jogo", imagem: "../img/jogos/jogo2.webp", link: "sinopse.html?id=jogo-2" },
+   { nome: "Half-Life 2", tipo: "Jogo", imagem: "../img/jogos/jogo1.webp", link: "sinopse.html?id=halflife" },
+   { nome: "Rain World", tipo: "Jogo", imagem: "../img/jogos/jogo2.webp", link: "sinopse.html?id=rainworld" },
   { nome: "Pokémon Legends: Arceus", tipo: "Jogo", imagem: "../img/jogos/jogo3.webp", link: "sinopse.html?id=pokemon-arceus" },
   { nome: "Deltarune", tipo: "Jogo", imagem: "../img/jogos/jogo4.webp", link: "sinopse.html?id=deltarune" }
 ];

@@ -2,8 +2,8 @@ const categorias = {
     filmes: {
         titulo: "Filmes",
         itens: [
-            { imagem: "../img/filmes/filme1.webp", alt: "Backrooms", link: "sinopse.html?id=filme-1" },
-            { imagem: "../img/filmes/filme2.webp", alt: "O Show de Truman", link: "sinopse.html?id=filme-2" },
+            { imagem: "../img/filmes/filme1.webp", alt: "Backrooms", link: "sinopse.html?id=  backrooms" },
+            { imagem: "../img/filmes/filme2.webp", alt: "O Show de Truman", link: "sinopse.html?id=show-truman" },
             { imagem: "../img/filmes/filme3.webp", alt: "Sonic 3: O Filme", link: "sinopse.html?id=sonic-3" },
             { imagem: "../img/filmes/filme4.webp", alt: "Harry Potter e o Cálice de Fogo", link: "sinopse.html?id=harry-potter-4" }
         ]
@@ -11,8 +11,8 @@ const categorias = {
     series: {
         titulo: "Séries",
         itens: [
-            { imagem: "../img/series/serie1.webp", alt: "JoJo's Bizarre Adventure: Golden Wind", link: "sinopse.html?id=serie-1" },
-            { imagem: "../img/series/serie2.webp", alt: "The Disastrous Life of Saiki K.", link: "sinopse.html?id=serie-2" },
+            { imagem: "../img/series/serie1.webp", alt: "JoJo's Bizarre Adventure: Golden Wind", link: "sinopse.html?id=jojo" },
+            { imagem: "../img/series/serie2.webp", alt: "The Disastrous Life of Saiki K.", link: "sinopse.html?id=saikik" },
             { imagem: "../img/series/serie3.webp", alt: "Pokémon Horizontes: Altas Esperanças", link: "sinopse.html?id=pokemon-horizontes" },
             { imagem: "../img/series/serie4.webp", alt: "Peixonauta", link: "sinopse.html?id=peixonauta" }
         ]
@@ -20,8 +20,8 @@ const categorias = {
     jogos: {
         titulo: "Jogos",
         itens: [
-            { imagem: "../img/jogos/jogo1.webp", alt: "Half-Life 2", link: "sinopse.html?id=jogo-1" },
-            { imagem: "../img/jogos/jogo2.webp", alt: "Rain World", link: "sinopse.html?id=jogo-2" },
+            { imagem: "../img/jogos/jogo1.webp", alt: "Half-Life 2", link: "sinopse.html?id=halflife" },
+            { imagem: "../img/jogos/jogo2.webp", alt: "Rain World", link: "sinopse.html?id=rainworld" },
             { imagem: "../img/jogos/jogo3.webp", alt: "Pokémon Legends: Arceus", link: "sinopse.html?id=pokemon-arceus" },
             { imagem: "../img/jogos/jogo4.webp", alt: "Deltarune", link: "sinopse.html?id=deltarune" }
         ]

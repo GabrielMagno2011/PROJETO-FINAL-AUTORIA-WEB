@@ -1,15 +1,15 @@
 const midias = {
     // ===== FILMES =====
-    "filme-1": {
+    "backrooms": {
         nome: "Backrooms",
         fundo: "../img/filmes/filme1.webp",
-        forum: "forum.html?id=filme-1",
+        forum: "forum.html?id=  backrooms",
         sinopse: "Quando uma anomalia dimensional abre passagem para um labirinto infinito de salas vazias, paredes amareladas e luzes fluorescentes zumbindo sem parar, aqueles que caem fora da realidade precisam encontrar uma saída enquanto descobrem que não estão sozinhos naqueles corredores."
     },
-    "filme-2": {
+    "show-truman": {
         nome: "O Show de Truman",
         fundo: "../img/filmes/filme2.webp",
-        forum: "forum.html?id=filme-2",
+        forum: "forum.html?id=show-truman",
         sinopse: "Truman Burbank acredita viver uma vida pacata e comum em uma cidade perfeita, sem imaginar que tudo ao seu redor é um gigantesco estúdio de televisão e que todos à sua volta são atores. Ao notar falhas estranhas em sua rotina, ele começa a questionar a própria realidade e decide buscar a liberdade."
     },
     "sonic-3": {
@@ -26,16 +26,16 @@ const midias = {
     },
 
     // ===== SÉRIES =====
-    "serie-1": {
+    "jojo": {
         nome: "JoJo's Bizarre Adventure: Golden Wind",
         fundo: "../img/series/serie1.webp",
-        forum: "forum.html?id=serie-1",
+        forum: "forum.html?id=jojo",
         sinopse: "Ambientada na Itália, a quinta parte de JoJo acompanha Giorno Giovanna, um jovem dono do Stand Gold Experience que sonha em se tornar um 'Gang-Star'. Para acabar com o tráfico de drogas que destrói sua cidade, ele se infiltra na poderosa máfia Passione ao lado da equipe de Bruno Bucciarati, enfrentando inimigos mortais até chegar ao misterioso chefe."
     },
-    "serie-2": {
+    "saikik": {
         nome: "The Disastrous Life of Saiki K.",
         fundo: "../img/series/serie2.webp",
-        forum: "forum.html?id=serie-2",
+        forum: "forum.html?id=saikik",
         sinopse: "Kusuo Saiki é um estudante do ensino médio que nasceu com praticamente todos os poderes psíquicos imagináveis, como telepatia, teletransporte e psicocinese. Tudo o que ele quer é levar uma vida pacata e passar despercebido, mas seus planos são constantemente arruinados por colegas excêntricos e situações absurdas."
     },
     "pokemon-horizontes": {
@@ -52,16 +52,16 @@ const midias = {
     },
 
     // ===== JOGOS =====
-    "jogo-1": {
+    "halflife": {
         nome: "Half-Life 2",
         fundo: "../img/jogos/jogo1.webp",
-        forum: "forum.html?id=jogo-1",
+        forum: "forum.html?id=halflife",
         sinopse: "Anos após o incidente em Black Mesa, a Terra foi dominada pelo império alienígena Combine e transformada em um estado policial opressor. Despertado de seu estado de estase, o cientista Gordon Freeman lidera a resistência humana a partir da Cidade 17, usando estratégia e a icônica Gravity Gun para lutar pela sobrevivência da humanidade."
     },
-    "jogo-2": {
+    "rainworld": {
         nome: "Rain World",
         fundo: "../img/jogos/jogo2.webp",
-        forum: "forum.html?id=jogo-2",
+        forum: "forum.html?id=rainworld",
         sinopse: "Em um ecossistema industrial em ruínas castigado por chuvas torrenciais mortais, você controla um pequeno lesma-gato separado de sua família. Sendo presa e predador ao mesmo tempo, é preciso caçar comida suficiente para hibernar antes da tempestade, despistar criaturas inteligentes e explorar um mundo implacável."
     },
     "pokemon-arceus": {
