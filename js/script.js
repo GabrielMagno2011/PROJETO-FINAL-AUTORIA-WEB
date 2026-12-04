@@ -220,7 +220,7 @@ const midias = {
         {
             usuario: "Rivulet",
             avatar: "../img/placeholder.jpg",
-            texto: "Wawawawawawa"
+            texto: "Wawawawawawawawa"
         }
     ]
     },
