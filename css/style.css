@@ -95,7 +95,7 @@ img {
     text-decoration: none;
     padding: 8px 14px;
     border-radius: 6px;
-    background-color: rgba(0, 0, 0, 0.6); /* fundo leve para dar leitura sobre a imagem */
+    background-color: #FF6B00 ; /* fundo leve para dar leitura sobre a imagem */
     color: white;
     white-space: nowrap;        /* impede o texto de quebrar linha */
 }
@@ -113,7 +113,9 @@ img {
     justify-content: center;
     flex-shrink: 0;             /* impede o botão de amassar se o título for grande */
 }
-
+#btn-salvar{
+  background-color: #FF6B00 ;
+}
 .abertura-sinopse button img, .abertura-forum button img {
     width: 100%;
     height: 100%;
