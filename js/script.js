@@ -207,6 +207,22 @@ const midias = {
         fundo: "../img/jogos/jogo2.webp",
         sinopse: "sinopse.html?id=rainworld",
         analises: [
+        {
+            usuario: "sCug",
+            avatar: "../img/placeholder.jpg",
+            texto: "Wawa"
+        },
+        {
+            usuario: "Artie",
+            avatar: "../img/placeholder.jpg",
+            texto: "Wawawawa"
+        },
+        {
+            usuario: "Rivulet",
+            avatar: "../img/placeholder.jpg",
+            texto: "Wawawawawawawawa"
+        }
+    ]
             {
                 usuario: "usuariox",
                 avatar: "../img/placeholder.jpg",
