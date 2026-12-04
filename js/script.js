@@ -223,22 +223,6 @@ const midias = {
             texto: "Wawawawawawawawa"
         }
     ]
-            {
-                usuario: "usuariox",
-                avatar: "../img/placeholder.jpg",
-                texto: "wawawawa"
-            },
-            {
-                usuario: "usuarioy",
-                avatar: "../img/placeholder.jpg",
-                texto: "Texto da segunda análise..."
-            },
-            {
-                usuario: "usuarioz",
-                avatar: "../img/placeholder.jpg",
-                texto: "Texto da terceira análise..."
-            }
-        ]
     },
     "pokemon-arceus": {
         nome: "Pokémon Legends: Arceus",
