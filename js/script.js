@@ -208,19 +208,19 @@ const midias = {
         sinopse: "sinopse.html?id=rainworld",
         analises: [
         {
-            usuario: "usuariox",
+            usuario: "sCug",
             avatar: "../img/placeholder.jpg",
-            texto: "Texto da primeira análise..."
+            texto: "Wawa"
         },
         {
-            usuario: "usuarioy",
+            usuario: "Artie",
             avatar: "../img/placeholder.jpg",
-            texto: "Texto da segunda análise..."
+            texto: "Wawawawa"
         },
         {
-            usuario: "usuarioz",
+            usuario: "Rivulet",
             avatar: "../img/placeholder.jpg",
-            texto: "Texto da terceira análise..."
+            texto: "Wawawawawawa"
         }
     ]
     },
